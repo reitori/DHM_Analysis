@@ -9,7 +9,7 @@ microscope.
 > design, Fourier-order isolation, complex-field reconstruction, and qualitative
 > sample validation.
 
-Full write-up, including theory, setup and results: [`Capstone_Report.pdf`](Capstone_Report.pdf).
+Full-write up: [`Report.pdf`](Capstone_Report.pdf).
 
 ## Install
 
